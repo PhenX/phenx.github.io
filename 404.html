@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Page not found</title>
+<script>
+  // Old Piwi documentation locations: anything under them goes to the same
+  // path on piwitests.dev, whose own 404 page maps the pages that moved.
+  ;(function () {
+    var prefixes = ['/playwright-dashboard', '/piwi-dashboard', '/piwi']
+    var path = window.location.pathname
+    for (var i = 0; i < prefixes.length; i++) {
+      var prefix = prefixes[i]
+      if (path === prefix || path.indexOf(prefix + '/') === 0) {
+        var rest = path.slice(prefix.length) || '/'
+        window.location.replace('https://piwitests.dev' + rest + window.location.search + window.location.hash)
+        return
+      }
+    }
+  })()
+</script>
+</head>
+<body>
+<p>Page not found.</p>
+<p>Looking for Piwi? Its documentation is at <a href="https://piwitests.dev/">piwitests.dev</a>.</p>
+</body>
+</html>
