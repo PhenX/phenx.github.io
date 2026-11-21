@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PhenX: projects</title>
+<meta name="description" content="Projects by PhenX: Piwi, a self-hosted Playwright dashboard; PhenX.EntityFrameworkCore.BulkInsert; Trazor. Also a major contributor to EntityFrameworkCore.Projectables and FluentMigrator.">
+<link rel="canonical" href="https://phenx.github.io/">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #fbfbfc;
+    --fg: #1b1d23;
+    --muted: #5d6270;
+    --line: #e3e5ea;
+    --accent: #6d28d9;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14151a;
+      --fg: #e8e9ed;
+      --muted: #9ca1ae;
+      --line: #2a2c34;
+      --accent: #a78bfa;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 640px; margin: 0 auto; padding: 56px 16px 72px; }
+  h1 { font-size: 1.75rem; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .lead { color: var(--muted); margin: 0 0 40px; }
+  h2 {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 40px 0 8px;
+  }
+  ul { list-style: none; margin: 0; padding: 0; }
+  li { padding: 16px 0; border-top: 1px solid var(--line); }
+  li:last-child { border-bottom: 1px solid var(--line); }
+  .name { font-weight: 600; font-size: 1.05rem; color: var(--fg); text-decoration: none; }
+  .name:hover { color: var(--accent); }
+  p { margin: 4px 0 0; }
+  .desc { color: var(--muted); }
+  .links { font-size: 0.9rem; margin-top: 6px; }
+  .links a { color: var(--accent); text-decoration: none; margin-right: 14px; }
+  .links a:hover { text-decoration: underline; }
+  footer { margin-top: 48px; color: var(--muted); font-size: 0.9rem; }
+  footer a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>PhenX</h1>
+  <p class="lead">Tools for testing, .NET data access and images.</p>
+
+  <h2>Projects</h2>
+  <ul>
+    <li>
+      <a class="name" href="https://piwitests.dev/">Piwi</a>
+      <p class="desc">A free, self-hosted dashboard for Playwright test results: it keeps every run, groups failures by root cause, scores flaky tests and suggests better locators.</p>
+      <p class="links"><a href="https://piwitests.dev/">Documentation</a><a href="https://piwitests.dev/demo/">Live demo</a><a href="https://github.com/PiwiTests/piwi">GitHub</a></p>
+    </li>
+    <li>
+      <a class="name" href="https://phenx.github.io/PhenX.EntityFrameworkCore.BulkInsert/">PhenX.EntityFrameworkCore.BulkInsert</a>
+      <p class="desc">Fast bulk insertion for Entity Framework Core on SQL Server, PostgreSQL, SQLite, MySQL and Oracle.</p>
+      <p class="links"><a href="https://phenx.github.io/PhenX.EntityFrameworkCore.BulkInsert/">Documentation</a><a href="https://github.com/PhenX/PhenX.EntityFrameworkCore.BulkInsert">GitHub</a></p>
+    </li>
+    <li>
+      <a class="name" href="https://trazor.studio/">Trazor</a>
+      <p class="desc">Converts raster images (PNG, JPEG) to SVG, entirely in your browser.</p>
+      <p class="links"><a href="https://trazor.studio/">Website</a><a href="https://github.com/PhenX/Trazor">GitHub</a></p>
+    </li>
+  </ul>
+
+  <h2>Major contributor to</h2>
+  <ul>
+    <li>
+      <a class="name" href="https://github.com/EFNext/EntityFrameworkCore.Projectables">EntityFrameworkCore.Projectables</a>
+      <p class="desc">Use properties and methods in your Entity Framework Core LINQ queries and have them translated to SQL.</p>
+      <p class="links"><a href="https://efnext.github.io/">Documentation</a><a href="https://github.com/EFNext/EntityFrameworkCore.Projectables">GitHub</a></p>
+    </li>
+    <li>
+      <a class="name" href="https://github.com/fluentmigrator/fluentmigrator">FluentMigrator</a>
+      <p class="desc">A migration framework for .NET: database schema changes written as C# classes.</p>
+      <p class="links"><a href="https://fluentmigrator.github.io/">Documentation</a><a href="https://github.com/fluentmigrator/fluentmigrator">GitHub</a></p>
+    </li>
+  </ul>
+
+  <footer><a href="https://github.com/PhenX">github.com/PhenX</a></footer>
+</main>
+</body>
+</html>
